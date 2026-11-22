@@ -897,7 +897,7 @@ template <class DATA_TYPE>
 void TaylorModel<DATA_TYPE>::derivative(TaylorModel<DATA_TYPE> & result, const unsigned int varIndex) const
 {
 	expansion.derivative(result.expansion, varIndex);
-	remainder = 0;
+	result.remainder = 0;
 }
 
 template <class DATA_TYPE>
